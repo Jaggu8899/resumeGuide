@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #1A91F0;
+  --primary-hover: #1576C4;
+}
+
+body {
+  @apply font-sans bg-[#1E2532] text-white antialiased;
+}
+
+.resume-shadow {
+  box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+}
+
+.premium-gradient {
+  background: linear-gradient(135deg, #1A91F0 0%, #0061C1 100%);
+}
+
+.bg-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(0,0,0,0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0,0,0,0.03) 1px, transparent 1px);
+}
+
+.text-glow {
+  text-shadow: 0 0 20px rgba(26, 145, 240, 0.4);
+}
